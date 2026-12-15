@@ -4,15 +4,6 @@
 
 I'm a passionate software development enthusiast with a strong foundation in computer applications and a keen interest in building scalable, practical, and user-friendly applications.
 
-💻 **Technical Skills**
-- **Languages:** Java, JavaScript, SQL, C++
-- **Backend:** Spring Boot, Spring Framework, Hibernate, Node.js, Express.js, REST APIs
-- **Frontend:** React.js, Next.js, HTML, CSS, Bootstrap
-- **Databases:** MySQL, MongoDB, SQLite
-- **AI/ML:** Generative AI, LLM Integration, RAG-based Applications, Groq API
-- **Cloud & DevOps:** AWS (EC2, S3), Docker, Render, Vercel
-- **Tools:** Git, GitHub, Postman, VS Code
-
 🚀 **What I'm Working On**
 - Building full-stack applications using Java, Spring Boot, and React.
 - Exploring Retrieval-Augmented Generation (RAG) and AI-powered applications.
