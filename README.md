@@ -1,4 +1,4 @@
-👋 Hi, I'm **Bhushan Maroti Bodhe**
+👋 Hi, I'm **Bhushan Bodhe**
 
 🎓 MCA Student | Aspiring Software Developer | Tech Enthusiast 🎓
 
