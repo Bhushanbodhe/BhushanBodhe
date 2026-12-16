@@ -1,4 +1,4 @@
-#  Hi 👋 , I'm Bhushan  Bodhe
+#  Hi 👋, I'm Bhushan  Bodhe
 
 💻 MCA Student | Aspiring Software Developer | Technology Enthusiast
 
